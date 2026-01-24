@@ -1,9 +1,9 @@
 # Hi there 👋
-I'm NaraFluorine, also known as BG2MJG(call sign in amateur radio).  
-JLU Software Engineering.  
+I'm NaraFluorine, also known as BG2MJG(call sign in amateur radio), majoring SE at JLU.  
 
 
-## ☁💡🎈
+## ☁💡🎈 Bronze Medal in ICPC
+
 ## 🎭 🌬️
 
 
@@ -20,7 +20,7 @@ JLU Software Engineering.
 
 <a href="https://wakatime.com"><img src="https://wakatime.com/share/@7541f927-03f4-425e-a53c-b60b2be44a75/d184cb81-9ab2-4487-bb0b-665a59baa9b8.png" /></a>
 
-o
+
 
 
 
